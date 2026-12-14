@@ -66,6 +66,14 @@ div.social-auth-vallic {
   line-height: 1.55;
 }
 
+/* Closed, it stays hidden whatever the theme says: the popover is a Drupal
+   container, and the browser's own [popover]:not(:popover-open) rule loses
+   to any theme rule for `.form-wrapper` or `div`. A browser without popovers
+   drops this rule and shows the text in place. */
+.social-auth-vallic__popover:not(:popover-open) {
+  display: none;
+}
+
 @supports (position-area: bottom) {
   .social-auth-vallic__popover {
     margin: 0.5rem 0;
