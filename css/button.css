@@ -7,8 +7,11 @@
  * itself takes the classes the site passes to SignInButton::build().
  */
 
-.social-auth-vallic {
+/* div.: the wrapper is a Drupal container, and themes often lay out every
+   `.form-wrapper` as a column; the button and its "?" share a row. */
+div.social-auth-vallic {
   display: flex;
+  flex-direction: row;
   align-items: stretch;
   gap: 0.5rem;
   anchor-scope: --social-auth-vallic;
@@ -58,7 +61,7 @@
   border: 1px solid var(--social-auth-vallic-border, #e4e6ea);
   border-radius: var(--social-auth-vallic-radius, 10px);
   background: var(--social-auth-vallic-surface, #fff);
-  box-shadow: var(--social-auth-vallic-shadow, 0 16px 40px rgba(20, 21, 24, 0.14), 0 2px 6px rgba(20, 21, 24, 0.06));
+  box-shadow: var(--social-auth-vallic-shadow, 0 16px 40px rgb(20, 21, 24, 0.14), 0 2px 6px rgb(20, 21, 24, 0.06));
   font-size: 0.875rem;
   line-height: 1.55;
 }
