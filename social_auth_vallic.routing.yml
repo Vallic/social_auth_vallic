@@ -1,0 +1,7 @@
+social_auth_vallic.settings_form:
+  path: 'admin/config/social-api/social-auth/vallic'
+  defaults:
+    _title: 'Vallic Cloud user authentication'
+    _form: '\Drupal\social_auth_vallic\Form\VallicAuthSettingsForm'
+  requirements:
+    _permission: 'administer social api authentication'

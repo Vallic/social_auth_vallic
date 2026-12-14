@@ -1,0 +1,6 @@
+# The button, the "?" beside it and the popover it opens.
+button:
+  version: 1.0.0
+  css:
+    component:
+      css/button.css: {}

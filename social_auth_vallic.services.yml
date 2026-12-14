@@ -1,0 +1,12 @@
+services:
+  # The console that signs people in, as configured.
+  social_auth_vallic.issuer:
+    class: Drupal\social_auth_vallic\Issuer
+    arguments: ['@config.factory']
+  Drupal\social_auth_vallic\Issuer: '@social_auth_vallic.issuer'
+
+  # "Continue with Vallic Cloud", with the "?" that says what it is.
+  social_auth_vallic.button:
+    class: Drupal\social_auth_vallic\SignInButton
+    arguments: ['@config.factory', '@string_translation']
+  Drupal\social_auth_vallic\SignInButton: '@social_auth_vallic.button'

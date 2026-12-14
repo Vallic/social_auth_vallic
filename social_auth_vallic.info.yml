@@ -1,0 +1,8 @@
+name: 'Social Auth Vallic Cloud'
+type: module
+description: 'Sign in with Vallic Cloud: a Social Auth network for sites that sign people in with their Vallic Cloud account (OpenID Connect, PKCE).'
+core_version_requirement: ^10.3 || ^11
+package: Social
+configure: social_auth_vallic.settings_form
+dependencies:
+  - social_auth:social_auth

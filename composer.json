@@ -1,0 +1,12 @@
+{
+    "name": "drupal/social_auth_vallic",
+    "description": "Sign in with Vallic Cloud: a Social Auth network for sites that sign people in with their Vallic Cloud account (OpenID Connect, PKCE).",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/social_auth_vallic",
+    "require": {
+        "php": ">=8.3",
+        "drupal/social_auth": "^4.1",
+        "league/oauth2-client": "^2.7"
+    }
+}

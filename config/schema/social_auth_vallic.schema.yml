@@ -1,0 +1,25 @@
+social_auth_vallic.settings:
+  type: config_object
+  label: 'Social Auth Vallic Cloud settings'
+  mapping:
+    client_id:
+      type: string
+      label: 'Client ID'
+    client_secret:
+      type: string
+      label: 'Client secret'
+    scopes:
+      type: string
+      label: 'Scopes to be requested'
+    endpoints:
+      type: string
+      label: 'API endpoints to be requested'
+    issuer:
+      type: uri
+      label: 'The Vallic Cloud console signing people in'
+    product:
+      type: label
+      label: 'This site''s name, as the "?" beside the button says it'
+    help:
+      type: boolean
+      label: 'Show a "?" beside the button that says what it is'
