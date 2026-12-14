@@ -25,5 +25,16 @@ variables:
   _LENIENT_ALLOW_LIST: 'social_api,social_auth'
   # Kernel tests run in separate processes; run test classes in parallel.
   _PHPUNIT_CONCURRENT: 1
+  # social_auth's and social_api's own deprecations, not this module's; core's
+  # ignore file is appended to it.
+  DRUPAL_DEPRECATION_FILTER_CONFIG: '{"projectIgnoreFile":"$CI_PROJECT_DIR/.deprecation-ignore.txt"}'
   # No JavaScript to lint.
   SKIP_ESLINT: 1
+
+# social_api's NetworkManager discovers plugins only by annotation, which
+# Drupal 12 refuses, so every test errors before it starts. Composer and
+# phpstan still run against the next major; the tests come back once
+# social_api reads attributes.
+phpunit (next major):
+  rules:
+    - when: never

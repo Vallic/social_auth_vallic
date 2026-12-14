@@ -1,0 +1,12 @@
+# Deprecations raised by the modules this one depends on, not by its own code.
+# CI reads this file through DRUPAL_DEPRECATION_FILTER_CONFIG (.gitlab-ci.yml),
+# with core's own ignore file appended. See https://www.drupal.org/node/3285162
+# for the format.
+
+# social_auth's entity type is still declared by annotation.
+%Using @EntityType annotation for plugin with ID social_auth is deprecated%
+
+# social_api's NetworkManager discovers plugins only by annotation. Drupal 12
+# refuses that outright, so the next major's tests stay off until social_api
+# reads attributes.
+%Not supporting attribute discovery in Drupal\\social_api\\Plugin\\NetworkManager is deprecated%

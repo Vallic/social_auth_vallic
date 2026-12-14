@@ -9,8 +9,8 @@
 
 .social-auth-vallic {
   display: flex;
-  gap: 0.5rem;
   align-items: stretch;
+  gap: 0.5rem;
   anchor-scope: --social-auth-vallic;
 }
 
@@ -22,24 +22,24 @@
 .social-auth-vallic__help {
   display: inline-grid;
   flex: none;
-  width: 2.375rem;
   place-items: center;
+  width: 2.375rem;
+  cursor: pointer;
+  color: var(--social-auth-vallic-text, #4a4d55);
   border: 1px solid var(--social-auth-vallic-border, #cfd4dc);
   border-radius: 999px;
   background: var(--social-auth-vallic-surface, #fff);
-  color: var(--social-auth-vallic-text, #4a4d55);
   font: inherit;
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1;
-  cursor: pointer;
   anchor-name: --social-auth-vallic;
 }
 
 .social-auth-vallic__help:hover,
 .social-auth-vallic__help:focus-visible {
-  background: var(--social-auth-vallic-surface-hover, #f2f3f5);
   color: var(--social-auth-vallic-text-strong, #141518);
+  background: var(--social-auth-vallic-surface-hover, #f2f3f5);
 }
 
 .social-auth-vallic__help:focus-visible {
@@ -53,22 +53,22 @@
   width: min(20rem, calc(100vw - 2rem));
   margin: auto;
   padding: 1rem;
+  text-align: start;
+  color: var(--social-auth-vallic-text, #4a4d55);
   border: 1px solid var(--social-auth-vallic-border, #e4e6ea);
   border-radius: var(--social-auth-vallic-radius, 10px);
   background: var(--social-auth-vallic-surface, #fff);
-  box-shadow: var(--social-auth-vallic-shadow, 0 16px 40px rgb(20 21 24 / 14%), 0 2px 6px rgb(20 21 24 / 6%));
-  color: var(--social-auth-vallic-text, #4a4d55);
+  box-shadow: var(--social-auth-vallic-shadow, 0 16px 40px rgba(20, 21, 24, 0.14), 0 2px 6px rgba(20, 21, 24, 0.06));
   font-size: 0.875rem;
   line-height: 1.55;
-  text-align: start;
 }
 
 @supports (position-area: bottom) {
   .social-auth-vallic__popover {
+    margin: 0.5rem 0;
     position-anchor: --social-auth-vallic;
     position-area: bottom span-left;
     position-try-fallbacks: flip-block;
-    margin: 0.5rem 0;
   }
 }
 
@@ -82,8 +82,8 @@
 }
 
 .social-auth-vallic__popover a {
+  text-decoration: underline;
   color: var(--social-auth-vallic-link, var(--social-auth-vallic-text-strong, #141518));
   font-weight: 500;
-  text-decoration: underline;
   text-underline-offset: 2px;
 }
