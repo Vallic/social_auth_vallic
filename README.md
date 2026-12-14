@@ -4,6 +4,8 @@ Sign in with Vallic Cloud: a [Social Auth](https://www.drupal.org/project/social
 
 Machine name: `social_auth_vallic`.
 
+**Not open to the public yet.** Vallic Cloud issues clients only to its own products for now, so a site outside them cannot sign anybody in with this module yet.
+
 ## What it checks
 
 Beyond what Social Auth's other networks do:
@@ -21,13 +23,7 @@ The manager implements Social Auth's `OAuth2ManagerInterface` instead of extendi
 ## Setup
 
 1. `composer require drupal/social_auth_vallic` and enable the module.
-2. Register the site on the Vallic Cloud console it signs in with. A Vallic Cloud operator runs, on that console:
-
-   ```bash
-   drush vc-oauth:client:add CLIENT_ID "Site name" --redirect-uri=https://example.com/user/login/vallic/callback
-   ```
-
-   It prints the client secret once.
+2. Ask Vallic Cloud for a client for the site (not open to the public yet), giving its name and its redirect URL, `https://example.com/user/login/vallic/callback`. You receive a client ID and a secret; the secret is shown only once.
 3. Enter the client ID and secret at **Configuration → Web services → Social API → User authentication → Vallic Cloud** (`/admin/config/social-api/social-auth/vallic`). The console defaults to production's, `https://console.vallic.com`.
 
 Keep the secret out of exported configuration. In `settings.php`:

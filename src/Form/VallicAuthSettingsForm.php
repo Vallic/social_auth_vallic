@@ -54,7 +54,7 @@ class VallicAuthSettingsForm extends SocialAuthSettingsForm {
 
     $config = $this->config('social_auth_vallic.settings');
 
-    $form['network']['#description'] = $this->t('Register this site on the Vallic Cloud console it signs in with. A Vallic Cloud operator runs <code>drush vc-oauth:client:add CLIENT_ID "Site name" --redirect-uri=REDIRECT_URL</code> there, with the redirect URL below, and gives you the client ID and the secret it prints once.');
+    $form['network']['#description'] = $this->t("Ask Vallic Cloud for a client for this site, giving its name and the redirect URL below. You receive a client ID and a secret; the secret is shown only once. Not open to the public yet: clients are issued only to Vallic Cloud's own products for now.");
 
     $form['network']['issuer'] = [
       '#type' => 'url',
